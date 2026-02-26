@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>proto-toolkit</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="container">
+      <h1>proto-toolkit</h1>
+      <p class="tagline">Lightweight JavaScript utility library that extends native prototypes.</p>
+    </header>
+
+    <main class="container">
+      <section>
+        <h2>Installation</h2>
+
+        <h3>Using npm</h3>
+        <pre><code>npm install proto-toolkit</code></pre>
+
+        <h3>Using CDN</h3>
+        <pre><code>&lt;script src="https://cdn.jsdelivr.net/npm/proto-toolkit/dist/proto-toolkit.umd.js"&gt;&lt;/script&gt;</code></pre>
+      </section>
+
+      <section>
+        <h2>Usage</h2>
+
+        <pre><code>import 'proto-toolkit';
+
+let name = "Kousik Chowdhury";
+console.log(name.mask());
+console.log(name.toAbbreviatedName());</code></pre>
+      </section>
+
+      <section>
+        <h2>Methods</h2>
+
+        <div class="method">
+          <h3>mask()</h3>
+          <p>Masks part of a string. Useful for hiding sensitive text.</p>
+          <pre><code>let name = 'Kousik Chowdhury'
+console.log(name.mask())
+// Output: Ko************ry</code></pre>
+        </div>
+
+        <div class="method">
+          <h3>toAbbreviatedName()</h3>
+          <p>Converts full name into abbreviated format.</p>
+          <pre><code>let name = "Kousik Chowdhury"
+console.log(name.toAbbreviatedName())
+// Output: K. Chowdhury</code></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <div class="footer-links">
+        <a href="https://kousikchowdhury.in" target="_blank">kousikchowdhury.in</a>
+        <a href="https://x.com/csakoushik" target="_blank">x.com/csakoushik</a>
+      </div>
+      <p>Version 1.0.1</p>
+      <p>MIT License</p>
+      <p>© 2026 Koushik Chowdhury</p>
+    </footer>
+  </body>
+</html>
